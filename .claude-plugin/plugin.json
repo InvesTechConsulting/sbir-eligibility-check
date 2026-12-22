@@ -1,0 +1,26 @@
+{
+  "name": "investech-sbir-check",
+  "displayName": "InvesTech SBIR Check",
+  "description": "Free SBIR/STTR eligibility check for US startups. Goes through ownership, size, principal investigator, place of work and R&D rules one by one, says what blocks you and how companies usually fix it, and points to the agencies that fit your technology.",
+  "version": "1.0.0",
+  "author": {
+    "name": "InvesTech Consulting",
+    "email": "kevin@investech-consulting.com",
+    "url": "https://investech-consulting.com/"
+  },
+  "homepage": "https://investech-consulting.com/",
+  "repository": "https://github.com/InvesTechConsulting/sbir-eligibility-check",
+  "license": "MIT",
+  "keywords": [
+    "sbir",
+    "sttr",
+    "eligibility",
+    "startups",
+    "non-dilutive-funding",
+    "grants",
+    "small-business"
+  ],
+  "documentationUrl": "https://github.com/InvesTechConsulting/sbir-eligibility-check#readme",
+  "supportUrl": "https://github.com/InvesTechConsulting/sbir-eligibility-check/issues",
+  "privacyPolicyUrl": "https://github.com/InvesTechConsulting/sbir-eligibility-check#data-and-privacy"
+}
