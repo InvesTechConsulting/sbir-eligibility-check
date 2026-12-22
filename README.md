@@ -16,7 +16,7 @@ It does not write proposals, submit anything, estimate your odds of winning or r
 
 ## Data and privacy
 
-The plugin is a set of text instructions. It has no server, runs no code, and collects, stores and sends no data. It does not ask Claude to read your files, memory or past chats. What you type stays in your Claude conversation, under your own Claude settings. When you ask about current dates, Claude may open public agency pages.
+The plugin is a set of text instructions. It has no server, runs no code, and collects, stores and sends no data. It does not ask Claude to read your files, memory or past chats. To check the rules, Claude asks about your company and its people: who owns it, their citizenship or green card status, and where the principal investigator works. No names are needed, and the answers are used only for the check. What you type stays in your Claude conversation, under your own Claude settings. When you ask about current dates, Claude may open public agency pages.
 
 If you ask for next steps, Claude may mention once that InvesTech Consulting, which made this check, offers a free report of open programs on its website. Using that form is your choice, and its [privacy policy](https://investech-consulting.com/privacy-policy/) applies there.
 
