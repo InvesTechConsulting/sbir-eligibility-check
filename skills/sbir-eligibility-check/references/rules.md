@@ -1,6 +1,6 @@
 # SBIR and STTR eligibility rules
 
-Checked against the sources below on December 22, 2026. The current solicitation always wins over this page.
+Checked against the sources below on December 24, 2026. The current solicitation always wins over this page.
 
 ## 1. Who can apply
 
@@ -35,7 +35,7 @@ Details that change the answer:
 **STTR**: the PI can be employed by the company or by the partner research institution at many agencies. NSF asks for a PI at the company and a co-PI at the research institution. Check the solicitation.
 
 - For a student, the university decides whether a student can be named PI on its side. Often a faculty member is the PI there.
-- The PI must be able to work legally in the United States. Citizenship is not required in general. Export-controlled (ITAR or EAR) defense topics can require US persons.
+- The PI must be able to work legally in the United States. NIH also asks that the PI legally reside in the United States. Citizenship is not required in general. Export-controlled (ITAR or EAR) defense topics can require US persons.
 
 ## 5. Who does the work
 
@@ -81,6 +81,6 @@ Ownership and size are tested **at the time of award**, so a company can sometim
 - SBA SBIR and STTR Policy Directive, May 2023: https://www.sbir.gov/sites/default/files/documents/SBA%20SBIR_STTR_POLICY_DIRECTIVE_May2023.pdf
 - SBIR.gov frequently asked questions: https://www.sbir.gov/faq
 - NIH eligibility criteria: https://seed.nih.gov/small-business-funding/small-business-program-basics/eligibility-criteria
-- NIH required registrations: https://seed.nih.gov/small-business-funding/how-to-apply/before-you-apply/register-company
+- NIH required registrations: https://seed.nih.gov/small-business-funding/how-to-apply/before-you-apply/register-company (last checked December 22, 2026)
 - NSF 26-510: https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation
 - Public Law 119-83: https://www.govinfo.gov/content/pkg/PLAW-119publ83/html/PLAW-119publ83.htm

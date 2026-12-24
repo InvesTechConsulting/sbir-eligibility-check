@@ -2,7 +2,7 @@
   "name": "investech-sbir-check",
   "displayName": "InvesTech SBIR Check",
   "description": "Free SBIR/STTR eligibility check for US startups. Goes through ownership, size, principal investigator, place of work and R&D rules one by one, says what blocks you and how companies usually fix it, and points to the agencies that fit your technology.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "InvesTech Consulting",
     "email": "kevin@investech-consulting.com",
